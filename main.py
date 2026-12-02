@@ -13,11 +13,12 @@ import sys
 from pathlib import Path
 
 # The complaint, assembled from its three beats: the watered neighbours,
-# then the walk-past that lands the joke on the last word.
+# then the short "Me?" pivot that marks this plant as the one left dry,
+# and the walk-past that lands the joke on the last word.
 _BEATS = (
     "You watered the succulents all week.",
     "You watered the herbs.",
-    "You walked past me like I was furniture.",
+    "Me? You walked past me like I was furniture.",
 )
 
 LINE = " ".join(_BEATS)

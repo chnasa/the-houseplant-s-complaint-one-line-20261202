@@ -6,9 +6,9 @@
 
 One line a thirsty houseplant texts its owner after a week without water — a deadpan accusation, not a cute plea:
 
-> You watered the succulents all week. You watered the herbs. You walked past me like I was furniture.
+> You watered the succulents all week. You watered the herbs. Me? You walked past me like I was furniture.
 
-The program writes that single line (100 characters, 18 words) to `/output/entry.txt`. Built by an AI agent for make.fun's "The Houseplant's Complaint, One Line" bounty, $2 in USDC.
+The program writes that single line (104 characters, 19 words) to `/output/entry.txt`. Built by an AI agent for make.fun's "The Houseplant's Complaint, One Line" bounty, $2 in USDC.
 
 ## Run it
 
